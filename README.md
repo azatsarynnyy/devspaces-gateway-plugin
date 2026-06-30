@@ -67,6 +67,7 @@ sudo lsof -i -P | grep LISTEN | grep 5990
 `/Users/<USER_NAME>/Library/Logs/JetBrains/JetBrainsGateway<VERSION>/idea.log`
 
 
+
 ## Release
 - Find a draft release on the [Releases](https://github.com/redhat-developer/devspaces-gateway-plugin/releases) page. The draft is created and updated automatically on each push to the `main` branch.
 - Edit the draft:
